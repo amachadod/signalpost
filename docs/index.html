@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+// This demo lives inside Oficio now: opened on its own, it sends you there. Inside Oficio, links to other pages open in a new tab.
+if (top === self) { if (location.hostname === "amachadod.github.io") location.replace("https://amachadod.github.io/oficio/#signalpost"); }
+else addEventListener("click", (e) => { const a = e.target.closest?.("a[href]"); if (a && /^http/.test(a.href) && a.origin + a.pathname !== location.origin + location.pathname) { a.target = "_blank"; a.rel = "noopener"; } }, true);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signalpost</title>
 <meta name="description" content="Tell Claude what goes where and when. Signalpost writes every post for each network, checks it against that network's rules, and schedules it only after you approve.">
@@ -426,7 +431,7 @@ npm test           # 18 tests</pre>
   <div class="wrap">
     <div class="row">
       <div><b style="color:var(--ink)">Signalpost</b> by Alberto Machado Domínguez · <a href="https://github.com/amachadod/signalpost">Code on GitHub</a> · MIT license · Contact: <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=albertomachdom@gmail.com" target="_blank" rel="noopener">albertomachdom@gmail.com</a></div>
-      <div>Also: <a href="https://amachadod.github.io/minuta/">Minuta</a> · <a href="https://amachadod.github.io/posta/">Posta</a> · <a href="https://amachadod.github.io/threadline/">Threadline</a> · <a href="https://amachadod.github.io/plano/">Plano</a></div>
+      <div>Also: <a href="https://amachadod.github.io/minuta/">Minuta</a> · <a href="https://amachadod.github.io/posta/">Posta</a> · <a href="https://amachadod.github.io/plano/">Plano</a></div>
     </div>
     <p style="margin:14px 0 0;font-size:13px">Claude, Upload-Post, Instagram, TikTok, YouTube, Facebook, LinkedIn, X, Threads, Pinterest and GitHub are trademarks of their owners. Signalpost is an independent project, not affiliated with any of them. The brands in the demo are fictional.</p>
   </div>

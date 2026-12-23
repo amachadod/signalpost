@@ -6,7 +6,7 @@
 
 Give Signalpost your reels, carousels and photos, and say in plain words which network each one goes to and when: "Trailer: Instagram reel, TikTok and YouTube Shorts on Tuesday at 19:00." Claude writes **a native post for every network** in your brand's voice, Signalpost **checks each one against that network's rules**, and nothing is scheduled until **you approve it in a pull request**. Then it goes to [Upload-Post](https://upload-post.com) and onto your **content calendar** (Markdown on GitHub, and an `.ics` file for any calendar app).
 
-👉 **[See the live demo](https://amachadod.github.io/signalpost/)**: an indie game's launch week (in English) and a hotel opening (in Spanish), run through the real code. Click any post in the calendar, then merge the pull request.
+👉 **[See the live demo](https://amachadod.github.io/oficio/#signalpost)**: an indie game's launch week (in English) and a hotel opening (in Spanish), run through the real code. Click any post in the calendar, then merge the pull request.
 
 *Portfolio project by Alberto Machado Domínguez. The brands, posts and media in the examples are fictional.*
 
@@ -217,14 +217,13 @@ Node.js 20+, no dependencies. Claude Messages API with forced tool use, Upload-P
 - [**Plano**](https://github.com/amachadod/plano): paid media budget forecaster
 - [**Minuta**](https://github.com/amachadod/minuta): turns calls into tasks for the right team
 - [**Posta**](https://github.com/amachadod/posta): turns email into a morning briefing, tasks and drafts
-- [**Threadline**](https://github.com/amachadod/threadline): a second brain that grows from your documents
 - **Signalpost**: plans, writes, checks and schedules your social posts
 
 ## License
 
 MIT. Claude, Upload-Post, Instagram, TikTok, YouTube, Facebook, LinkedIn, X, Threads, Pinterest and GitHub are trademarks of their respective owners. Signalpost is an independent project and is not affiliated with any of them.
 
-See how it fits together: [https://amachadod.github.io/ai-front-desk/](https://amachadod.github.io/ai-front-desk/)
+Part of [Oficio](https://amachadod.github.io/oficio/), nine tools that work together.
 
 ---
 Built by Alberto Machado Domínguez · [albertomachdom@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=albertomachdom@gmail.com)
