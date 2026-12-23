@@ -227,4 +227,4 @@ MIT. Claude, Upload-Post, Instagram, TikTok, YouTube, Facebook, LinkedIn, X, Thr
 See how it fits together: [https://amachadod.github.io/ai-front-desk/](https://amachadod.github.io/ai-front-desk/)
 
 ---
-Built by Alberto Machado Domínguez · [albertomachdom@gmail.com](mailto:albertomachdom@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/)
+Built by Alberto Machado Domínguez · [albertomachdom@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=albertomachdom@gmail.com)
